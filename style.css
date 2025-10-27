@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    width: 700px;
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.email {
+    text-align: right;
+    font-size: 14px;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.summary {
+    flex: 1;
+    text-align: justify;
+    margin-right: 10px;
+}
+
+.intro img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 5px;
+    text-align: left;
+}
+
+ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
